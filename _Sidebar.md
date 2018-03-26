@@ -2,7 +2,7 @@ Ressources :
 
 - [Getting started](https://github.com/netm4ul/netm4ul/wiki/Getting-started)
 - [Configuration](https://github.com/netm4ul/netm4ul/wiki/Configuration)
-- [User Interface](https://github.com/netm4ul/netm4ul/wiki/UserInterface)
+- [User Interface](https://github.com/netm4ul/netm4ul/wiki/User-Interface)
 - [HTTP API](https://github.com/netm4ul/netm4ul/wiki/API)
 - [Modules](https://github.com/netm4ul/netm4ul/wiki/Modules)
 - [Database](https://github.com/netm4ul/netm4ul/wiki/Database)
