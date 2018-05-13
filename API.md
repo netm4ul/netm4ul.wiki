@@ -24,4 +24,3 @@ All the JSON fields are **lowercase** and most of them are omitted if empty.
 | CodeCouldNotDecodeJSON | Invalid JSON           | Could not decode provided json : invalid json  | error   |
 | CodeDatabaseError      | Database Error         | Some error occured with the database           | error   |
 | CodeNotImplementedYet  | Method not implemented | This endpoint is not implemented yet           | error   |
-| 999      | Not Implemented Yet | This endpoint is not available yet             | error   |
