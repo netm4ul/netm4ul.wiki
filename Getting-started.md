@@ -20,7 +20,8 @@ NOTE : If running with the provided `docker-compose.yml`, the `netm4ul.conf` **m
 ## Running without Docker
 
 Netm4ul need to store its result somewhere.
-You can use either a MongoDB, or use the filesystem.
+You can use either MongoDB, or use the filesystem.
+Change this setting in the netm4ul.conf ["mongodb" or "jsondb"]
 
 - [Mongodb database](https://www.mongodb.com)
 
@@ -50,10 +51,15 @@ Netm4ul has a command line interface :
 ```
 
 You can enable (temporary) auto-completion with :
+bash :
 ```
-source<(./netm4ul -completion)
+source<(./netm4ul completion sh)
 ```
-Add this line to your `.bashrc` for persistence
+zsh :
+```
+source<(./netm4ul completion zsh)
+```
+Add this line to your `~/.bashrc` for persistence.
 
 ## API
 
