@@ -6,8 +6,8 @@ Netm4ul is a distributed recon & pentesting tool.
 
 ```
 git clone https://github.com/netm4ul/netm4ul
-vim netm4ul.conf # change credentials (db, api, etc...)
-docker-compose up --build # you can add the "-d" option to detach your terminal, but you will need to "docker log" to see dev traces
+vim netm4ul.conf.docker # change credentials (db, api, etc...)
+docker-compose up --build # you can add the "-d" option to detach your terminal, but you will need to "docker log" to see traces
 ```
 
 This should download and run :
@@ -19,7 +19,9 @@ NOTE : If running with the provided `docker-compose.yml`, the `netm4ul.conf` **m
 
 ## Running without Docker
 
-Netm4ul only needs one MongoDB database
+Netm4ul need to store its result somewhere.
+You can use either a MongoDB, or use the filesystem.
+
 - [Mongodb database](https://www.mongodb.com)
 
 If you are building it from source, you will also need 
@@ -30,27 +32,31 @@ You can use `make` to build sources.
 
 Some modifications to the config file are required.
 ```
+./netm4ul setup
 vim netm4ul.conf # change credentials (db, api, etc...) and ip / ports
 ```
 
 Then, you will need to run one master and one client (node) instances.
 ```
-./netm4ul -server # in one terminal
-./netm4ul -client # in  another terminal
+./netm4ul start server # in one terminal
+./netm4ul start client # in  another terminal
 ```
 
 ## Control your nodes
 
 Netm4ul has a command line interface :
 ```
-./netm4ul -targets <somedomain,ip,ip range(CIDR)>
+./netm4ul run <domain,ip,ip range(CIDR)>
 ```
 
 You can enable (temporary) auto-completion with :
 ```
 source<(./netm4ul -completion)
 ```
+Add this line to your `.bashrc` for persistence
 
-There is also the HTTP Rest API, running on port `8080` by default.
+## API
 
-2 more UI are WIP : interactive CLI and a web ui
+Netm4ul provided and HTTP Rest API, running on port `8080` by default.
+See [API](https://github.com/netm4ul/netm4ul/wiki/API)
+
