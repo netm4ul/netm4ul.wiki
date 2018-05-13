@@ -53,7 +53,7 @@ Netm4ul has a command line interface :
 You can enable (temporary) auto-completion with :
 bash :
 ```
-source<(./netm4ul completion sh)
+source<(./netm4ul completion bash)
 ```
 zsh :
 ```
